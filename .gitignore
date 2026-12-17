@@ -1,0 +1,19 @@
+# Environments & Secrets
+.env
+.env.qa
+.env.ultra
+.env.localhost
+!.env*.example
+
+# Python / Virtualenv / Cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Test Reports & Runtime Artifacts
+reports/
+*.log
+.DS_Store
+Thumbs.db
